@@ -1,0 +1,14 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+.env
+dist/
+build/
+.DS_Store
+ios/Pods/
+ios/build/
+android/build/
+android/app/build/
+*.keystore
+*.jks
