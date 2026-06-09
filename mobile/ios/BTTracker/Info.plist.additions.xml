@@ -1,0 +1,28 @@
+<!--
+  Add these keys inside the <dict> of your ios/BTTracker/Info.plist
+
+  Required for Bluetooth (BLE) access:
+-->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>BT Tracker uses Bluetooth to detect nearby tracked devices and start data collection.</string>
+
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>BT Tracker uses Bluetooth to detect nearby tracked devices.</string>
+
+<!-- Required for location access -->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>BT Tracker records your location when a tracked Bluetooth device is nearby.</string>
+
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+<string>BT Tracker records your location in the background when a tracked Bluetooth device is nearby.</string>
+
+<key>NSLocationAlwaysUsageDescription</key>
+<string>BT Tracker records your location in the background when a tracked Bluetooth device is nearby.</string>
+
+<!-- Required for background location updates -->
+<key>UIBackgroundModes</key>
+<array>
+  <string>bluetooth-central</string>
+  <string>location</string>
+  <string>fetch</string>
+</array>
